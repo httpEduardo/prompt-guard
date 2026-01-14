@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PromptGuard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">Injection risk scan</p>
+        <h1>PromptGuard</h1>
+        <p>Identify risky prompt injection signals.</p>
+      </header>
+      <section class="panel">
+        <textarea id="textInput" rows="7" placeholder="Paste a prompt..."></textarea>
+        <button id="scanButton">Scan</button>
+      </section>
+      <section class="panel">
+        <h2>Report</h2>
+        <div id="report" class="report"></div>
+      </section>
+    </main>
+    <div class="pulse"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
